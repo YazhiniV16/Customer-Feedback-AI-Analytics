@@ -1,0 +1,7 @@
+
+pandas
+transformers
+torch
+streamlit
+plotly
+ollama

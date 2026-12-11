@@ -1,0 +1,16 @@
+review_id,customer_id,product,rating,review_text,review_date,sentiment,sentiment_score
+R001,C101,Wireless Headphones,1,My order arrived five days late. Very disappointing delivery service.,2026-12-01,NEGATIVE,0.9998
+R002,C102,Smart Watch,5,Excellent product. Battery life is amazing and delivery was fast.,2026-12-02,POSITIVE,0.9998
+R003,C103,Laptop Stand,2,The product quality is poor. The stand feels weak and unstable.,2026-12-02,NEGATIVE,0.9998
+R004,C104,Wireless Mouse,4,Good product and comfortable to use. Happy with the purchase.,2026-12-03,POSITIVE,0.9999
+R005,C105,Smart Watch,1,Customer support is not responding to my complaint. Very frustrating.,2026-12-03,NEGATIVE,0.9997
+R006,C106,Keyboard,3,Average product. The keys are fine but the price is too high.,2026-12-04,NEGATIVE,0.9974
+R007,C107,Wireless Headphones,5,Amazing sound quality. I would definitely recommend this product.,2026-12-04,POSITIVE,0.9999
+R008,C108,Laptop Stand,1,Received a damaged product. I want a replacement immediately.,2026-12-05,NEGATIVE,0.9994
+R009,C109,Wireless Mouse,2,The mouse stopped working after two days. Poor quality.,2026-12-05,NEGATIVE,0.9998
+R010,C110,Keyboard,4,Good typing experience and reasonable price.,2026-12-06,POSITIVE,0.9997
+R011,C111,Smart Watch,2,Battery drains very quickly. Not satisfied with the product.,2026-12-06,NEGATIVE,0.9995
+R012,C112,Wireless Headphones,3,Product is okay but packaging was damaged.,2026-12-07,NEGATIVE,0.9964
+R013,C113,Keyboard,5,Excellent keyboard. Comfortable keys and great build quality.,2026-12-08,POSITIVE,0.9999
+R014,C114,Laptop Stand,1,Delivery was delayed and nobody from support helped me.,2026-12-08,NEGATIVE,0.9998
+R015,C115,Wireless Mouse,5,Great value for money. Works perfectly.,2026-12-09,POSITIVE,0.9999

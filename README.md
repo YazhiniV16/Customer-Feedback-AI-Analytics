@@ -51,6 +51,19 @@ Downloadable Reports
 - Generate AI-powered customer feedback summaries and recommendations.
 - Download customer review data and AI insights.
 
+## Application Screenshots
+
+### Customer Feedback Dashboard
+
+![Customer Feedback Dashboard](screenshots/Dashboard.png)
+
+### Sentiment Analysis
+
+![Sentiment Analysis](screenshots/Sentiment_Analysis.png)
+
+### AI-Generated Business Insights
+
+![AI Insights](screenshots/AI_Insights.png)
 ## Project Structure
 
 ```text
